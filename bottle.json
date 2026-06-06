@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "AquaFlow Stainless Steel Bottle",
+    "brand": "AquaFlow",
+    "capacity": "750ml",
+    "color": "Blue",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8"
+  },
+  {
+    "id": 2,
+    "name": "HydroPeak Sports Bottle",
+    "brand": "HydroPeak",
+    "capacity": "1000ml",
+    "color": "Black",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1523362628745-0c100150b504"
+  },
+  {
+    "id": 3,
+    "name": "EcoSip Reusable Bottle",
+    "brand": "EcoSip",
+    "capacity": "500ml",
+    "color": "Green",
+    "price": 18.5,
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d"
+  },
+  {
+    "id": 4,
+    "name": "MountainTrail Insulated Bottle",
+    "brand": "MountainTrail",
+    "capacity": "1200ml",
+    "color": "Silver",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1610824352934-c10d87b700cc"
+  },
+  {
+    "id": 5,
+    "name": "PureDrop Smart Bottle",
+    "brand": "PureDrop",
+    "capacity": "650ml",
+    "color": "White",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2"
+  }
+]
